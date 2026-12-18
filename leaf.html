@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh banana leaves for homes, hotels, functions and catering.">
+  <title>Sri Green Leaves | Fresh Banana Leaves</title>
+  <style>
+    :root{--green:#124b25;--deep:#092f17;--leaf:#3d8a36;--gold:#f4d43c;--cream:#fffdf1;--muted:#637264}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#18351f;background:var(--cream)}
+    a{color:inherit;text-decoration:none}.topbar{background:var(--deep);color:#fff;padding:9px 6%;display:flex;justify-content:flex-end;gap:25px;font-size:14px}
+    header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 3px 14px #102e1718;padding:13px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:11px;color:var(--green)}.brand-mark{font-size:36px}.brand strong{display:block;font-family:Georgia,serif;font-size:25px}.brand small{color:#5b6c5b}
+    nav{display:flex;gap:23px;align-items:center;font-weight:700;font-size:14px}nav a:hover{color:var(--leaf)}
+    .order{background:var(--gold);color:#152c12;padding:12px 19px;border-radius:30px;font-weight:800}
+    .hero{min-height:470px;background:linear-gradient(90deg,#092c16e8 0%,#092c1680 48%,#092c1608 100%),url('images/banana-leaves-photo.png') center/cover;display:flex;align-items:center;padding:70px 8%;color:#fff}
+    .hero-content{max-width:590px}.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font: bold clamp(40px,6vw,68px)/1.05 Georgia,serif;margin:16px 0}.hero p{font-size:18px;line-height:1.7;max-width:520px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:14px 23px;border-radius:30px;background:var(--gold);color:#173017;font-weight:800}.btn.outline{background:transparent;border:2px solid #fff;color:#fff}
+    .trust{display:grid;grid-template-columns:repeat(4,1fr);background:#f0f5e7;padding:22px 7%;gap:15px;text-align:center}.trust div{font-weight:700;color:var(--green)}.trust span{display:block;font-size:25px;margin-bottom:7px}
+    section{padding:72px 7%}.section-head{text-align:center;margin:0 auto 35px;max-width:680px}.section-head .eyebrow{color:var(--leaf)}h2{font: bold clamp(29px,4vw,40px) Georgia,serif;color:var(--green);margin:9px 0 12px}.section-head p{color:var(--muted);line-height:1.7}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:23px}.product{background:#fff;border:1px solid #e4eadb;border-radius:17px;overflow:hidden;box-shadow:0 8px 24px #1c42100c;transition:.2s}.product:hover{transform:translateY(-5px);box-shadow:0 13px 28px #1c42101c}
+    .product-photo{height:185px;background:#edf4e6;display:flex;align-items:center;justify-content:center;overflow:hidden}.product-photo img{width:100%;height:100%;object-fit:cover}.product-info{padding:22px}.product-info h3{color:var(--green);font: bold 23px Georgia,serif;margin:0 0 8px}.dimension{color:var(--muted);font-size:14px}.price{font-size:28px;color:var(--leaf);font-weight:900;margin:15px 0 5px}.product-info small{color:#849084}
+    .about{background:#edf4e6;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about img{width:100%;height:340px;object-fit:cover;border-radius:18px}.about p{line-height:1.8;color:#526454}.ticks{padding:0;list-style:none;line-height:2.2}.ticks li:before{content:"✓";color:var(--leaf);font-weight:900;margin-right:10px}
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.how-card{padding:25px;background:#fff;border-radius:15px;text-align:center;border:1px solid #e7ecdf}.how-card span{font-size:35px}.how-card h3{color:var(--green)}
+    .cta{background:linear-gradient(110deg,#0b391a,#28733a);color:white;text-align:center;padding:55px 7%}.cta h2{color:white}.cta p{color:#e1eee0;line-height:1.7}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-card{background:#fff;border:1px solid #e6ecdf;padding:27px;border-radius:16px}.contact-card p{line-height:1.9;color:var(--muted)}
+    footer{background:#082b14;color:#e9f3e8;padding:35px 7%;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}footer p{color:#c4d6c3;font-size:14px}
+    @media(max-width:850px){header{flex-wrap:wrap}nav{order:3;width:100%;overflow:auto;padding:8px 0}nav a{white-space:nowrap}.products{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.topbar{justify-content:center;flex-wrap:wrap}.hero{min-height:430px;padding:55px 7%}.products,.how-grid,.contact-grid{grid-template-columns:1fr}section{padding:52px 6%}.brand strong{font-size:21px}.trust{padding:20px 5%}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>☎ 7695845223</span><span>📍 Perundurai</span></div>
+  <header>
+    <a class="brand" href="#home"><span class="brand-mark">🌿</span><span><strong>Sri Green Leaves</strong><small>Freshness on Every Leaf</small></span></a>
+    <nav><a href="#home">Home</a><a href="#about">About Us</a><a href="#products">Our Leaves</a><a href="#why-us">Why Choose Us</a><a href="#contact">Contact</a></nav>
+    <a class="order" href="#contact">Order Now</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Fresh • Natural • Traditional</div>
+        <h1>Fresh Banana Leaves for Every Occasion</h1>
+        <p>Bring tradition to your table with fresh, carefully selected banana leaves. Perfect for homes, hotels, celebrations, functions and catering.</p>
+        <div class="hero-actions"><a class="btn" href="#products">Explore Leaf Sizes →</a><a class="btn outline" href="#contact">Contact Our Shop</a></div>
+      </div>
+    </section>
+
+    <div class="trust">
+      <div><span>🍃</span>Fresh Leaves</div><div><span>🧼</span>Clean & Carefully Selected</div>
+      <div><span>📦</span>Bulk Orders Welcome</div><div><span>🚚</span>Delivery Enquiry</div>
+    </div>
+
+    <section id="products">
+      <div class="section-head"><div class="eyebrow">Our Products</div><h2>Banana Leaf Sizes & Prices</h2><p>Choose the leaf size you need. The prices below are sample prices; replace them with your actual shop rates.</p></div>
+      <div class="products">
+        <article class="product"><div class="product-photo"><img src="images/banana-leaves-photo.png" alt="Fresh banana leaves"></div><div class="product-info"><h3>Small Size</h3><div class="dimension">Approx. 1.5–2 feet</div><div class="price">₹5 <small>/ leaf</small></div><small>Suitable for small servings</small></div></article>
+        <article class="product"><div class="product-photo"><img src="images/banana-leaves-photo.png" alt="Fresh green banana leaf"></div><div class="product-info"><h3>Medium Size</h3><div class="dimension">Approx. 2–2.5 feet</div><div class="price">₹8 <small>/ leaf</small></div><small>Great for regular meals</small></div></article>
+        <article class="product"><div class="product-photo"><img src="images/banana-leaves-photo.png" alt="Large fresh banana leaf"></div><div class="product-info"><h3>Large Size</h3><div class="dimension">Approx. 2.5–3 feet</div><div class="price">₹12 <small>/ leaf</small></div><small>Ideal for functions and feasts</small></div></article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div><div class="eyebrow">About Our Business</div><h2>A Natural Tradition, Delivered Fresh</h2><p>We supply banana leaves for everyday meals and special occasions. Our goal is to provide fresh-looking, carefully handled leaves with friendly service for individual customers and bulk buyers.</p><ul class="ticks"><li>Options for different leaf sizes</li><li>Enquiries for weddings and functions</li><li>Bulk order availability</li><li>Friendly customer support</li></ul></div>
+      <img src="images/banana-leaves-photo.png" alt="Fresh banana leaves arranged at a farm">
+    </section>
+
+    <section id="why-us">
+      <div class="section-head"><div class="eyebrow">Why Choose Us</div><h2>Simple, Fresh and Convenient</h2><p>We make it easy to find the right banana leaves for your needs.</p></div>
+      <div class="how-grid"><div class="how-card"><span>🌱</span><h3>Fresh Selection</h3><p>Leaves selected with care for your requirements.</p></div><div class="how-card"><span>📏</span><h3>Different Sizes</h3><p>Small, medium and large size options.</p></div><div class="how-card"><span>🤝</span><h3>Bulk Enquiries</h3><p>Contact us for catering, hotels and event orders.</p></div></div>
+    </section>
+
+    <div class="cta"><div class="eyebrow">Have an Order?</div><h2>Make Your Next Meal Traditional</h2><p>Contact us to ask about availability, current prices and bulk orders.</p><a class="btn" href="#contact">Get in Touch →</a></div>
+
+    <section id="contact">
+      <div class="section-head"><div class="eyebrow">Contact Us</div><h2>We Would Love to Hear From You</h2><p>Update the sample details below with your real business contact information.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Shop Information</h3><p>📞 Phone: 7695845223<br>📍 Address : Perundurai<br>🕒 Business hours: 8.00 A.M to 10.00 P.M</p></div>
+        <div class="contact-card"><h3>Order & Enquiries</h3><p>Ask about today's stock, exact sizes, delivery and bulk prices.</p><a class="btn" href="https://wa.me/" target="_blank" rel="noopener">Open WhatsApp</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div><strong>🌿 Sri Green Leaves</strong><p>Freshness on Every Leaf.</p></div><div><strong>Quick Links</strong><p><a href="#products">Products</a> · <a href="#about">About</a> · <a href="#contact">Contact</a></p></div><div><p>© 2026 Sri Green Leaves. All rights reserved.</p></div></footer>
+</body>
+</html>
